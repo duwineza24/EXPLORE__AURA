@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+        @keyframes float1 {
+          0% { transform: translate(0,0) }
+          25% { transform: translate(60px,-40px) }
+          50% { transform: translate(0,60px) }
+          75% { transform: translate(-60px,40px) }
+          100% { transform: translate(0,0) }
+        }
+        @keyframes float2 {
+          0% { transform: translate(0,0) }
+          25% { transform: translate(-50px,30px) }
+          50% { transform: translate(0,-50px) }
+          75% { transform: translate(50px,20px) }
+          100% { transform: translate(0,0) }
+        }
+        @keyframes float3 {
+          0% { transform: translate(0,0) }
+          25% { transform: translate(80px,20px) }
+          50% { transform: translate(-40px,50px) }
+          75% { transform: translate(20px,-40px) }
+          100% { transform: translate(0,0) }
+        }
+        @keyframes float4 {
+          0% { transform: translate(0,0) }
+          25% { transform: translate(-30px,50px) }
+          50% { transform: translate(40px,-30px) }
+          75% { transform: translate(-20px,20px) }
+          100% { transform: translate(0,0) }
+        }
+
+        .animate-float1 { animation: float1 8s infinite ease-in-out; }
+        .animate-float2 { animation: float2 10s infinite ease-in-out; }
+        .animate-float3 { animation: float3 9s infinite ease-in-out; }
+        .animate-float4 { animation: float4 11s infinite ease-in-out; }
+      

@@ -1,0 +1,23 @@
+{
+	"auth": {
+		"register_success": "User registered successfully",
+		"login_success": "Login successful"
+	},
+	"errors": {
+		"not_found": "Resource not found",
+		"server_error": "Server error"
+	},
+	"notifications": {
+		"new_job": "New job posted in your area!"
+	},
+	"job": {
+		"posted_successfully": "job.posted_successfully"
+	},
+	"place": {
+		"created": "place.created"
+	},
+	"event": {
+		"rsvp_success": "event.rsvp_success",
+		"already_rsvp": "event.already_rsvp"
+	}
+}

@@ -1,0 +1,13 @@
+{
+  "auth": {
+    "register_success": "Umukoresha yanditswe neza",
+    "login_success": "Kwinjira byagenze neza"
+  },
+  "errors": {
+    "not_found": "Icyo usaba nticyabonetse",
+    "server_error": "Ikosa rya server"
+  },
+  "notifications": {
+    "new_job": "Akazi gashya kari mu gace kawe!"
+  }
+}
